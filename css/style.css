@@ -1,0 +1,19 @@
+.innerqoute{
+    font-family:  'Times New Roman', Times, serif;
+}
+.innerqoute p{
+    font-size: 200%;
+} 
+
+.innerqoute  h1{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+   font-size: 500%;
+}
+.btn{
+ transition: all 0.5s ;
+}
+.btn:hover{
+
+    background-color: green;
+   
+}
